@@ -5,8 +5,8 @@
 
 ```text
 🌞 아침                     487 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.94 % 
-🌆 낮　                     1630 commits        █████████░░░░░░░░░░░░░░░░   36.61 % 
-🌃 저녁                     1693 commits        ██████████░░░░░░░░░░░░░░░   38.03 % 
+🌆 낮　                     1629 commits        █████████░░░░░░░░░░░░░░░░   36.59 % 
+🌃 저녁                     1694 commits        ██████████░░░░░░░░░░░░░░░   38.05 % 
 🌙 밤　                     642 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.42 % 
 ```
 
@@ -17,41 +17,41 @@
 🕑︎ Timezone: Asia/Seoul
 
 💬 프로그래밍 언어들: 
-Markdown                 5 hrs 20 mins       █████░░░░░░░░░░░░░░░░░░░░   21.43 % 
-Rust                     4 hrs 24 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.66 % 
-Java                     3 hrs 17 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.21 % 
-SQL                      2 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.22 % 
-JavaScript               1 hr 35 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.40 % 
+Markdown                 4 hrs 45 mins       ██████░░░░░░░░░░░░░░░░░░░   22.12 % 
+Rust                     3 hrs 57 mins       █████░░░░░░░░░░░░░░░░░░░░   18.45 % 
+Java                     2 hrs 24 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.19 % 
+Kotlin                   2 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.98 % 
+JavaScript               1 hr 42 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.98 % 
 
 🔥 에디터들: 
-Claude Code              12 hrs 42 mins      █████████████░░░░░░░░░░░░   50.95 % 
-IntelliJ IDEA            7 hrs 45 mins       ████████░░░░░░░░░░░░░░░░░   31.08 % 
-Min                      4 hrs 29 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.97 % 
+Claude Code              11 hrs 16 mins      █████████████░░░░░░░░░░░░   52.54 % 
+Min                      7 hrs 12 mins       ████████░░░░░░░░░░░░░░░░░   33.54 % 
+IntelliJ IDEA            2 hrs 59 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.91 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 52 mins (51.59%)
+⏱ AI Coding Time: 11 hrs 26 mins (53.29%)
 
-✍️ 16,579 lines written by AI, 4,465 lines written by hand (78.78% AI-written)
+✍️ 14,175 lines written by AI, 4,273 lines written by hand (76.84% AI-written)
 
-🔤 9,369,959 Input Tokens, 1,568,615 Output Tokens
+🔤 8,858,252 Input Tokens, 1,388,838 Output Tokens
 
-💵 $136.70 Estimated AI Cost This Week
+💵 $116.22 Estimated AI Cost This Week
 
-🧠 30 AI Sessions, 120 AI Prompts
+🧠 29 AI Sessions, 103 AI Prompts
 
-Opus                     16,734 lines        █████████████████████████   98.81 % 
-Sonnet                   201 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.19 % 
+Opus                     14,229 lines        █████████████████████████   98.61 % 
+Sonnet                   201 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.39 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 78.78% of written lines came from AI
-📚 Verbose Prompter — average 2,680 characters per prompt
+🤖 AI-Driven — 76.84% of written lines came from AI
+📚 Verbose Prompter — average 2,948 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 45.57% of changed lines were hand-edited
+🚀 High AI Trust — 23.56% of changed lines were hand-edited
 ```
 
 
- Last Updated on 16/12/2026 10:34:52 UTC
+ Last Updated on 16/12/2026 22:36:48 UTC
 <!--END_SECTION:waka-->
