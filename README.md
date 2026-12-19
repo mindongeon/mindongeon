@@ -17,41 +17,41 @@
 🕑︎ Timezone: Asia/Seoul
 
 💬 프로그래밍 언어들: 
-Kotlin                   2 hrs 8 mins        █████░░░░░░░░░░░░░░░░░░░░   18.41 % 
-Markdown                 2 hrs 8 mins        █████░░░░░░░░░░░░░░░░░░░░   18.40 % 
-Java                     1 hr 48 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.48 % 
-Rust                     1 hr 13 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.53 % 
-Python                   1 hr 2 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.91 % 
+Kotlin                   2 hrs 8 mins        █████░░░░░░░░░░░░░░░░░░░░   18.80 % 
+Markdown                 2 hrs 8 mins        █████░░░░░░░░░░░░░░░░░░░░   18.79 % 
+Java                     1 hr 36 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.08 % 
+Rust                     1 hr 13 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.75 % 
+Python                   1 hr 2 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.10 % 
 
 🔥 에디터들: 
-Min                      5 hrs 51 mins       █████████████░░░░░░░░░░░░   50.39 % 
-Claude Code              5 hrs 9 mins        ███████████░░░░░░░░░░░░░░   44.33 % 
-IntelliJ IDEA            36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.28 % 
+Min                      5 hrs 51 mins       █████████████░░░░░░░░░░░░   51.45 % 
+Claude Code              5 hrs 7 mins        ███████████░░░░░░░░░░░░░░   44.89 % 
+IntelliJ IDEA            25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.66 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 14 mins (45.07%)
+⏱ AI Coding Time: 5 hrs 12 mins (45.64%)
 
 ✍️ 7,729 lines written by AI, 3,561 lines written by hand (68.46% AI-written)
 
-🔤 9,507,510 Input Tokens, 846,849 Output Tokens
+🔤 9,390,855 Input Tokens, 830,340 Output Tokens
 
-💵 $80.73 Estimated AI Cost This Week
+💵 $79.72 Estimated AI Cost This Week
 
-🧠 16 AI Sessions, 47 AI Prompts
+🧠 15 AI Sessions, 46 AI Prompts
 
 Opus                     7,751 lines         █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 68.46% of written lines came from AI
-📚 Verbose Prompter — average 3,330 characters per prompt
+📚 Verbose Prompter — average 3,402 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 31.84% of changed lines were hand-edited
+🚀 High AI Trust — 31.8% of changed lines were hand-edited
 ```
 
 
- Last Updated on 18/12/2026 19:41:34 UTC
+ Last Updated on 19/12/2026 19:05:17 UTC
 <!--END_SECTION:waka-->
