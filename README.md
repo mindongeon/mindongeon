@@ -36,21 +36,21 @@ IntelliJ IDEA            3 mins              ░░░░░░░░░░░�
 
 ✍️ 214 lines written by AI, 4,351 lines written by hand (4.69% AI-written)
 
-🔤 914,542 Input Tokens, 41,290 Output Tokens
+🔤 125,589 Input Tokens, 40,187 Output Tokens
 
-💵 $5.59 Estimated AI Cost This Week
+💵 $2.25 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 5 AI Prompts
+🧠 2 AI Sessions, 4 AI Prompts
 
 Opus                     214 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 4.69% of written lines came from AI
-📝 Concise Prompter — average 31 characters per prompt
+📝 Concise Prompter — average 32 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
 🔍 Hands-On Reviewer — 95.4% of changed lines were hand-edited
 ```
 
 
- Last Updated on 24/12/2026 20:33:58 UTC
+ Last Updated on 25/12/2026 20:31:26 UTC
 <!--END_SECTION:waka-->
