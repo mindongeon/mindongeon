@@ -4,10 +4,10 @@
 **저는 저녁형 인간이에요. 🦉** 
 
 ```text
-🌞 아침                     487 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.92 % 
-🌆 낮　                     1636 commits        █████████░░░░░░░░░░░░░░░░   36.68 % 
-🌃 저녁                     1695 commits        ██████████░░░░░░░░░░░░░░░   38.00 % 
-🌙 밤　                     642 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.39 % 
+🌞 아침                     490 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.97 % 
+🌆 낮　                     1639 commits        █████████░░░░░░░░░░░░░░░░   36.70 % 
+🌃 저녁                     1695 commits        █████████░░░░░░░░░░░░░░░░   37.95 % 
+🌙 밤　                     642 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.38 % 
 ```
 
 
@@ -17,24 +17,24 @@
 🕑︎ Timezone: Asia/Seoul
 
 💬 프로그래밍 언어들: 
-Java                     2 hrs 17 mins       ████████░░░░░░░░░░░░░░░░░   32.45 % 
-Markdown                 1 hr 44 mins        ██████░░░░░░░░░░░░░░░░░░░   24.58 % 
-Java Properties          1 hr 15 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.83 % 
-JavaScript               34 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.03 % 
-XML                      31 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.51 % 
+Java                     2 hrs 56 mins       ████████░░░░░░░░░░░░░░░░░   30.83 % 
+Markdown                 2 hrs 18 mins       ██████░░░░░░░░░░░░░░░░░░░   24.16 % 
+Java Properties          1 hr 22 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.33 % 
+XML                      1 hr 11 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.47 % 
+JavaScript               48 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.43 % 
 
 🔥 에디터들: 
-Min                      6 hrs 33 mins       ███████████████████████░░   92.78 % 
-Claude Code              27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.43 % 
-IntelliJ IDEA            3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.79 % 
+Min                      8 hrs 59 mins       ████████████████████████░   94.06 % 
+Claude Code              27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.76 % 
+IntelliJ IDEA            6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 29 mins (6.89%)
+⏱ AI Coding Time: 29 mins (5.1%)
 
-✍️ 214 lines written by AI, 4,351 lines written by hand (4.69% AI-written)
+✍️ 214 lines written by AI, 4,453 lines written by hand (4.59% AI-written)
 
 🔤 87,316 Input Tokens, 26,164 Output Tokens
 
@@ -45,12 +45,12 @@ IntelliJ IDEA            3 mins              ░░░░░░░░░░░�
 Opus                     214 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 4.69% of written lines came from AI
+🧑‍💻 Mostly Hands-On — 4.59% of written lines came from AI
 📝 Concise Prompter — average 30 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 95.4% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 95.62% of changed lines were hand-edited
 ```
 
 
- Last Updated on 27/12/2026 19:35:39 UTC
+ Last Updated on 29/12/2026 00:11:34 UTC
 <!--END_SECTION:waka-->
